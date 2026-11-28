@@ -1,0 +1,20 @@
+[
+  {
+    "id": "mx0p7khg-buxp9",
+    "referenceCode": "KK-2026-0101",
+    "kind": "wedding",
+    "name": "Ananya Sen",
+    "phone": "+91 98300 44556",
+    "email": "ananya@example.com",
+    "date": "2026-12-22",
+    "time": "",
+    "guests": "320",
+    "eventType": "Traditional Bengali Wedding",
+    "mealSession": "",
+    "floor": "Third Floor — Wedding & Banquet Hall",
+    "legalAgeConfirmed": false,
+    "notes": "",
+    "status": "Pending Concierge Confirmation",
+    "createdAt": "2026-11-28T17:42:50.740Z"
+  }
+]

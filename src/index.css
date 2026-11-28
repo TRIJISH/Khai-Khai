@@ -1,0 +1,71 @@
+@import "tailwindcss";
+
+@theme {
+  --color-royal-red: #8E2025;
+  --color-ochre: #C89B36;
+  --color-ivory: #F5EBD7;
+  --color-pure-white: #FFFFFF;
+  --color-obsidian: #171412;
+
+  --font-serif: "Playfair Display", Georgia, "Times New Roman", serif;
+  --font-sans: "DM Sans", system-ui, -apple-system, sans-serif;
+  --font-bengali: "Noto Serif Bengali", Georgia, serif;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    background-color: #F5EBD7;
+    color: #171412;
+  }
+
+  body {
+    font-family: var(--font-sans);
+    background-color: #F5EBD7;
+    color: #171412;
+    -webkit-font-smoothing: antialiased;
+    overflow-x: hidden;
+  }
+
+  h1, h2, h3, h4 {
+    font-family: var(--font-serif);
+    text-wrap: balance;
+  }
+
+  button, a, input, select, textarea {
+    &:focus-visible {
+      outline: 2px solid #C89B36;
+      outline-offset: 2px;
+    }
+  }
+}
+
+.font-bengali {
+  font-family: var(--font-bengali);
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Subtle zamindari geometric frame */
+.zamindari-frame {
+  border: 1px solid #C89B36;
+  box-shadow: inset 0 0 0 4px #F5EBD7, inset 0 0 0 5px rgba(200, 155, 54, 0.45);
+}
+
+.zamindari-frame-dark {
+  border: 1px solid #C89B36;
+  box-shadow: inset 0 0 0 4px #171412, inset 0 0 0 5px rgba(200, 155, 54, 0.45);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

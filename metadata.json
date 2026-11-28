@@ -1,0 +1,6 @@
+{
+  "name": "KHAI KHAI — The Royal Taste of Bengal",
+  "description": "Luxury five-floor Bengali Zamindari palace restaurant, colonial bar, wedding & banquet hall, royal buffet, and private club in Kolkata.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
